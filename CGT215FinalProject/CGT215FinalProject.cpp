@@ -14,19 +14,9 @@ void Move(PhysicsRectangle& player, int elapsedMS) {
     float move_speed = 0.1;
     if (Keyboard::isKeyPressed(Keyboard::Right)) {
         player.setVelocity(Vector2f(move_speed, player.getVelocity().y));
-        //Vector2f newPos(player.getCenter());
-        //newPos.x = newPos.x + (player.getVelocity().y * (elapsedMS / 1000));
-        //player.setCenter(newPos);
-        
-        //cout << "X VELOCITY" << player.getVelocity().x << endl;
-        ////player.setVelocity(Vector2f(0.1,0));
     }
     else if (Keyboard::isKeyPressed(Keyboard::Left)) {
         player.setVelocity(Vector2f(-move_speed, player.getVelocity().y));
-        //Vector2f newPos(player.getCenter());
-        //newPos.x = newPos.x - (0.1 * elapsedMS);
-        //player.setCenter(newPos);
-        //cout << newPos.x << endl;
     }
     else {
         player.setVelocity(Vector2f(player.getVelocity().x * 0.9, player.getVelocity().y));
